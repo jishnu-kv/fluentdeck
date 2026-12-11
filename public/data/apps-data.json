@@ -593,6 +593,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/1357310795/MyComputerManager/master/MyComputerManager/Resources/openbox.svg"
           },
           {
+            "name": "NotchNook Windows",
+            "link": "https://notchnook.win/",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "Paid",
+            "logo_url": "/assets/apps/notchnook-windows.webp",
+            "original_logo_url": "https://notchnook.win/img/icon-128.webp"
+          },
+          {
             "name": "RevitLookup",
             "link": "https://github.com/lookup-foundation/RevitLookup",
             "tag": "WDM",
@@ -13285,6 +13296,17 @@
             "price": "Free",
             "logo_url": "/assets/apps/never-sleep.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.14623.13781034298287524.c79bf65e-1486-4b40-9361-025b06314983.b3490c8d-9bfb-4d21-9ce9-7275fed5386d?h=115"
+          },
+          {
+            "name": "NotchNook Windows",
+            "link": "https://notchnook.win/",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "Paid",
+            "logo_url": "/assets/apps/notchnook-windows.webp",
+            "original_logo_url": "https://notchnook.win/img/icon-128.webp"
           },
           {
             "name": "Notification Reader",
