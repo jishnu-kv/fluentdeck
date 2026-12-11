@@ -205,6 +205,15 @@
             "original_logo_url": "https://raw.githubusercontent.com/OceanCyanTech/CompInfo/refs/heads/main/CompInfoIcon.ico"
           },
           {
+            "name": "Constellate",
+            "link": "https://apps.microsoft.com/detail/9P2ZF3HVBGZX",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free"
+          },
+          {
             "name": "Context Menu Manager Plus",
             "link": "https://github.com/PLFJY/ContextMenuMgr",
             "tag": "WDM",
@@ -4714,6 +4723,15 @@
             "original_logo_url": "https://raw.githubusercontent.com/airtaxi/AT-Image-Converter/refs/heads/master/AT%20Image%20Converter/Assets/Icon.png"
           },
           {
+            "name": "Constellate",
+            "link": "https://apps.microsoft.com/detail/9P2ZF3HVBGZX",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free"
+          },
+          {
             "name": "FaceFusion",
             "link": "https://apps.microsoft.com/detail/9n51zv1t45wr",
             "tag": "WD",
@@ -5032,6 +5050,15 @@
                 "price": "FOSS",
                 "logo_url": "/assets/apps/at-image-converter.webp",
                 "original_logo_url": "https://raw.githubusercontent.com/airtaxi/AT-Image-Converter/refs/heads/master/AT%20Image%20Converter/Assets/Icon.png"
+              },
+              {
+                "name": "Constellate",
+                "link": "https://apps.microsoft.com/detail/9P2ZF3HVBGZX",
+                "tag": "WDM",
+                "tags": [
+                  "WDM"
+                ],
+                "price": "Free"
               },
               {
                 "name": "FaceFusion",
