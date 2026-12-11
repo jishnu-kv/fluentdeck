@@ -85,6 +85,16 @@
             "original_logo_url": "https://raw.githubusercontent.com/ShortDevelopment/Audio-Router/main/src/Assets/Square150x150Logo.scale-200.png"
           },
           {
+            "name": "Aurequo",
+            "link": "https://github.com/tiendungdo12/Aurequo",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS"
+          },
+          {
             "name": "AZMusicDownloader",
             "link": "https://github.com/AZ-Studio-2023/AZMusicDownloader",
             "tag": "WDM",
@@ -600,6 +610,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/mycomputermanager.webp",
             "original_logo_url": "https://raw.githubusercontent.com/1357310795/MyComputerManager/master/MyComputerManager/Resources/openbox.svg"
+          },
+          {
+            "name": "NKS Task Manager",
+            "link": "https://github.com/nks-hub/nks-taskmgr",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/nks-task-manager.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/nks-hub/nks-taskmgr/master/assets/app.png"
           },
           {
             "name": "NotchNook Windows",
@@ -1343,6 +1364,16 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/ailoganalyzer.webp",
             "original_logo_url": "https://raw.githubusercontent.com/smartzan63/AiLogAnalyzer/refs/heads/master/Code/AiLogAnalyzer.UI/Resources/WB_ICON.ico"
+          },
+          {
+            "name": "Aurequo",
+            "link": "https://github.com/tiendungdo12/Aurequo",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS"
           },
           {
             "name": "AUTOVID",
@@ -10834,6 +10865,17 @@
             "price": "Free",
             "logo_url": "/assets/apps/hardware-information.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.386.13532574610468921.35adf2bf-53cd-4964-afe5-54040892203c.8c46fbcc-7fc6-4c10-9b05-627e2ded276e?h=115"
+          },
+          {
+            "name": "NKS Task Manager",
+            "link": "https://github.com/nks-hub/nks-taskmgr",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/nks-task-manager.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/nks-hub/nks-taskmgr/master/assets/app.png"
           },
           {
             "name": "NockMon",
