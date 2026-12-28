@@ -330,6 +330,15 @@
             "original_logo_url": "https://raw.githubusercontent.com/pooriyayt/pulse-system-monitor/main/Pulse/Assets/StoreLogo.png"
           },
           {
+            "name": "Remio",
+            "link": "https://remio.net/?ct=gh-winui",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "Free"
+          },
+          {
             "name": "Remote Buddy",
             "link": "https://github.com/zfdang/remote-buddy-windows",
             "tag": "WDM",
@@ -9874,6 +9883,15 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/quinslate.webp",
             "original_logo_url": "https://raw.githubusercontent.com/SergeyLukashov/QuinSlate/master/QuinSlate.Ui/Assets/StoreLogo.png"
+          },
+          {
+            "name": "Remio",
+            "link": "https://remio.net/?ct=gh-winui",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "Free"
           },
           {
             "name": "Remote Go - Remote Control",
