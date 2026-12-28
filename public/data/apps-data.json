@@ -6,6 +6,15 @@
         "subheading": "",
         "apps": [
           {
+            "name": "FocusHaze",
+            "link": "https://github.com/pietruh00s/FocusHaze",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Paid"
+          },
+          {
             "name": "PDFKram",
             "link": "https://github.com/eXpl0it3r/pdfkram",
             "tag": "WD",
@@ -26,6 +35,18 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/shellthumbs.webp",
             "original_logo_url": "https://raw.githubusercontent.com/jishnu-kv/ShellThumbs/main/src/assets/logo_150x150.png"
+          },
+          {
+            "name": "ZapWin",
+            "link": "https://github.com/joseemdc/ZapWin",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/zapwin.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png"
           }
         ]
       }
@@ -8777,6 +8798,15 @@
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.56894.14423936499072745.f231410b-5777-40fb-9a7f-6f8cb7d94919.72b1b477-9be7-4b17-bfba-6b34c7dcb2a7?h=115"
           },
           {
+            "name": "FocusHaze",
+            "link": "https://github.com/pietruh00s/FocusHaze",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Paid"
+          },
+          {
             "name": "Fluent Stopwatch",
             "link": "https://apps.microsoft.com/detail/9plk7b7qqfz7",
             "tag": "WDM",
@@ -9845,6 +9875,24 @@
             "price": "Free",
             "logo_url": "/assets/apps/laney.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.41862.13823708528388452.7d598df5-c725-4cd6-b0a9-cb52751b96fe.895cd14b-ded5-461b-9425-ff76d235cc02?h=115"
+          }
+        ]
+      },
+      {
+        "subheading": "WhatsApp",
+        "icon_url": null,
+        "apps": [
+          {
+            "name": "ZapWin",
+            "link": "https://github.com/joseemdc/ZapWin",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/zapwin.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png"
           }
         ]
       }
