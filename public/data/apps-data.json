@@ -350,6 +350,17 @@
             "original_logo_url": "https://avatars.githubusercontent.com/u/1241196?v=4"
           },
           {
+            "name": "ReWeave",
+            "link": "https://apps.microsoft.com/detail/9mx4pfccv3rc",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/reweave.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/himoN7/ReWeave-Docs/main/docs/media/logo.png"
+          },
+          {
             "name": "ShadowViewer",
             "link": "https://github.com/kitUIN/ShadowViewer",
             "tag": "WDM",
@@ -7997,6 +8008,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/plotree.webp",
             "original_logo_url": "https://raw.githubusercontent.com/Htkym/Plotree/refs/heads/main/src/Plotree/Assets/StoreLogo.png"
+          },
+          {
+            "name": "ReWeave",
+            "link": "https://apps.microsoft.com/detail/9mx4pfccv3rc",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/reweave.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/himoN7/ReWeave-Docs/main/docs/media/logo.png"
           },
           {
             "name": "Sketchable Plus",
