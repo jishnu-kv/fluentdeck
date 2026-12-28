@@ -436,6 +436,16 @@
             "original_logo_url": "https://raw.githubusercontent.com/blueberry2568/TVBox-for-Windows/main/windows/TVBox.Windows/Assets/icons/icon.png"
           },
           {
+            "name": "Unisky",
+            "link": "https://apps.microsoft.com/detail/9MXTS7G6FCHX",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS"
+          },
+          {
             "name": "VigilWatt",
             "link": "https://github.com/evren-oct/vigil-watt",
             "tag": "WDM",
@@ -10687,6 +10697,16 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/darksky.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.60620.13727569916254149.e6e4931e-b7dc-4c7b-9ca2-3b8bcbe37885.c25b6177-a8da-4f23-a5e1-bda8503891e3?h=210"
+          },
+          {
+            "name": "Unisky",
+            "link": "https://apps.microsoft.com/detail/9MXTS7G6FCHX",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS"
           },
           {
             "name": "Traysky",
