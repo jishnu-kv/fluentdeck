@@ -383,6 +383,15 @@
             "original_logo_url": "https://raw.githubusercontent.com/jishnu-kv/ShellThumbs/main/src/assets/logo_150x150.png"
           },
           {
+            "name": "SideNote Pro",
+            "link": "https://apps.microsoft.com/detail/9MW6HXSGF59S",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Paid"
+          },
+          {
             "name": "SikaTimeTracker",
             "link": "https://github.com/Jamesika/SikaTimeTracker",
             "tag": "WD",
@@ -492,6 +501,15 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/winbittorrent.webp",
             "original_logo_url": "https://github.com/Gorbachevvv/winBitTorrent/raw/master/docs/images/logo.png"
+          },
+          {
+            "name": "Workivo: Work & Time Tracker",
+            "link": "https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "Free"
           },
           {
             "name": "Xampp Multidomain Manager",
@@ -864,6 +882,15 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/rodel-agent.webp",
             "original_logo_url": "https://github.com/Richasy/Rodel.Agent/raw/main/assets/logo.png"
+          },
+          {
+            "name": "SideNote Pro",
+            "link": "https://apps.microsoft.com/detail/9MW6HXSGF59S",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Paid"
           },
           {
             "name": "TxtAIEditor",
@@ -10266,6 +10293,15 @@
             "price": "Free",
             "logo_url": "/assets/apps/words-come-true.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.61018.14210947881639559.ccaddfbf-d0cf-4da1-b847-b89ad794e3b7.6c56ec3e-52b0-441c-b5dd-d94a0f472f51?h=115"
+          },
+          {
+            "name": "Workivo: Work & Time Tracker",
+            "link": "https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "Free"
           }
         ]
       }
