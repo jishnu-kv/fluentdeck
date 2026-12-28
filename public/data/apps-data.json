@@ -6,13 +6,284 @@
         "subheading": "",
         "apps": [
           {
+            "name": "Adobe Camera Profiles Unlocker",
+            "link": "https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/adobe-camera-profiles-unlocker.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker/master/src/Unlocker.WinUI/Assets/Square150x150Logo.scale-200.png"
+          },
+          {
+            "name": "BetterClipboard",
+            "link": "https://github.com/Nucs/BetterClipboard",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/betterclipboard.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/Nucs/BetterClipboard/main/packaging/msix/Assets/StoreLogo.scale-400.png"
+          },
+          {
+            "name": "Camera Watermark",
+            "link": "https://github.com/qianchuan0124/camera-water-mark",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/camera-watermark.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/qianchuan0124/camera-water-mark/main/resource/logos/xmage.png"
+          },
+          {
+            "name": "CanvasMind",
+            "link": "https://github.com/martin98-afk/CanvasMind",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/canvasmind.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/martin98-afk/CanvasMind/master/icons/logo3.png"
+          },
+          {
+            "name": "Claude Usage for Windows",
+            "link": "https://github.com/sr-kai/claudeusagewin",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/claude-usage-for-windows.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/sr-kai/claudeusagewin/main/icons/claudeusagewin.ico"
+          },
+          {
+            "name": "Cloudfluent One",
+            "link": "https://github.com/CloudfluentOne/CloudfluentOne",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/cloudfluent-one.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/CloudfluentOne/CloudfluentOne/main/CloudflareOne.Fluent/Assets/AppMark.png"
+          },
+          {
+            "name": "Comrade",
+            "link": "https://github.com/antoniovazquezblanco/Comrade",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/comrade.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/antoniovazquezblanco/Comrade/main/COMrade/Assets/AppIcon.png"
+          },
+          {
+            "name": "DingLater",
+            "link": "https://github.com/zJay26/DingLater",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/dinglater.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/zJay26/DingLater/main/src/DingLater.App/Assets/IconCandidates/hourglass.png"
+          },
+          {
+            "name": "DocWen",
+            "link": "https://github.com/ZHYX91/docwen",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/docwen.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/ZHYX91/docwen/main/assets/icon.png"
+          },
+          {
+            "name": "Easydict",
+            "link": "https://github.com/xiaocang/easydict_win32",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/easydict.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/xiaocang/easydict_win32/master/dotnet/src/Easydict.WinUI/Assets/Branding/AppIconSource.png"
+          },
+          {
+            "name": "FluentSetup",
+            "link": "https://github.com/TIANLI0/FluentSetup",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/fluentsetup.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/TIANLI0/FluentSetup/main/src/Builder/Assets/AppIcon.png"
+          },
+          {
+            "name": "FluentTweaker",
+            "link": "https://github.com/builtbybel/FluentTweaker",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/fluenttweaker.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/builtbybel/FluentTweaker/main/Winslop.Legacy/Winslop/AppIcon.png"
+          },
+          {
+            "name": "FlyPhotos",
+            "link": "https://github.com/riyasy/FlyPhotos",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/flyphotos.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/riyasy/FlyPhotos/main/Src/FlyPhotos/Assets/app-icon.ico"
+          },
+          {
             "name": "FocusHaze",
             "link": "https://github.com/pietruh00s/FocusHaze",
             "tag": "WDM",
             "tags": [
               "WDM"
             ],
-            "price": "Paid"
+            "price": "Paid",
+            "logo_url": "/assets/apps/focushaze.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/pietruh00s/FocusHaze/main/docs/assets/icon.png"
+          },
+          {
+            "name": "GuanLan",
+            "link": "https://github.com/48645970/guanlan",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/guanlan.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/48645970/guanlan/master/resources/images/logo.png"
+          },
+          {
+            "name": "HDREZKA",
+            "link": "https://github.com/eddinwork/HDREZKA",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/hdrezka.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/eddinwork/HDREZKA/main/src/HDREZKA.App/Assets/logo.png"
+          },
+          {
+            "name": "Hermes Desktop",
+            "link": "https://github.com/RedWoodOG/Hermes-Desktop",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/hermes-desktop.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/RedWoodOG/Hermes-Desktop/main/Desktop/HermesDesktop/Assets/Square150x150Logo.scale-200.png"
+          },
+          {
+            "name": "Integrated Mod Manager",
+            "link": "https://github.com/uyujkk/Integrated_Mod_Manager",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/integrated-mod-manager.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/src/WinUI3/Assets/AppIcon.png"
+          },
+          {
+            "name": "KeePass Fluent Theme",
+            "link": "https://github.com/WestMc002/KeePass-Fluent-Theme",
+            "tag": "WD",
+            "tags": [
+              "WD",
+              "🎨"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/keepass-fluent-theme.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/WestMc002/KeePass-Fluent-Theme/main/Resources/GS-Logo.png"
+          },
+          {
+            "name": "Lyric2TTML",
+            "link": "https://github.com/6hdj/lrc-ttml",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/lyric2ttml.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/6hdj/lrc-ttml/main/docs/icon.png"
+          },
+          {
+            "name": "Momoka",
+            "link": "https://github.com/cudamin/Momoka",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/momoka.webp",
+            "original_logo_url": "https://github.com/cudamin.png"
+          },
+          {
+            "name": "mpvw",
+            "link": "https://github.com/ikas-mc/mpv-winui-player",
+            "tag": "WDA",
+            "tags": [
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/mpvw.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/ikas-mc/mpv-winui-player/main/mpv-winui/mpv-winui/Assets/StoreLogo.scale-400.png"
+          },
+          {
+            "name": "MV2 Launcher",
+            "link": "https://github.com/onlytrisdev/chrome-enable-mv2",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/mv2-launcher.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/onlytrisdev/chrome-enable-mv2/main/src/Mv2Enabler.Gui/Assets/Square150x150Logo.scale-200.png"
+          },
+          {
+            "name": "Nlight",
+            "link": "https://github.com/brandonzorn/Nlight",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/nlight.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/brandonzorn/Nlight/master/.github/assets/readme_logo.png"
+          },
+          {
+            "name": "OmenXHub",
+            "link": "https://github.com/MasonDye/OmenXHub",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/omenxhub.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/MasonDye/OmenXHub/main/assets/logo.png"
           },
           {
             "name": "PDFKram",
@@ -26,6 +297,61 @@
             "original_logo_url": "https://raw.githubusercontent.com/eXpl0it3r/pdfkram/refs/heads/master/res/pdfkram.ico"
           },
           {
+            "name": "Porthole",
+            "link": "https://github.com/celloza/porthole",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/porthole.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/celloza/porthole/main/src/Porthole.App/Assets/Square150x150Logo.scale-200.png"
+          },
+          {
+            "name": "PrintDialogX",
+            "link": "https://github.com/Fei-Sheng-Wu/PrintDialogX",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/printdialogx.webp",
+            "original_logo_url": "https://avatars.githubusercontent.com/u/36951947?v=4"
+          },
+          {
+            "name": "Pulse",
+            "link": "https://github.com/pooriyayt/pulse-system-monitor",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/pulse.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/pooriyayt/pulse-system-monitor/main/Pulse/Assets/StoreLogo.png"
+          },
+          {
+            "name": "Remote Buddy",
+            "link": "https://github.com/zfdang/remote-buddy-windows",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/remote-buddy.webp",
+            "original_logo_url": "https://avatars.githubusercontent.com/u/1241196?v=4"
+          },
+          {
+            "name": "ShadowViewer",
+            "link": "https://github.com/kitUIN/ShadowViewer",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/shadowviewer.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/kitUIN/ShadowViewer/master/ShadowViewer/Assets/StoreLogo.scale-400.png"
+          },
+          {
             "name": "ShellThumbs",
             "link": "https://github.com/jishnu-kv/ShellThumbs",
             "tag": "WDM",
@@ -35,6 +361,139 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/shellthumbs.webp",
             "original_logo_url": "https://raw.githubusercontent.com/jishnu-kv/ShellThumbs/main/src/assets/logo_150x150.png"
+          },
+          {
+            "name": "SikaTimeTracker",
+            "link": "https://github.com/Jamesika/SikaTimeTracker",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/sikatimetracker.webp",
+            "original_logo_url": "https://avatars.githubusercontent.com/u/23502082?v=4"
+          },
+          {
+            "name": "SuperCalc",
+            "link": "https://github.com/CS-LX/SuperCalc",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/supercalc.webp",
+            "original_logo_url": "https://avatars.githubusercontent.com/u/102494904?v=4"
+          },
+          {
+            "name": "Tailscale",
+            "link": "https://tailscale.com/download/windows",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/tailscale.webp",
+            "original_logo_url": "https://tailscale.com/favicon.png"
+          },
+          {
+            "name": "TVBox for Windows",
+            "link": "https://github.com/blueberry2568/TVBox-for-Windows",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/tvbox-for-windows.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/blueberry2568/TVBox-for-Windows/main/windows/TVBox.Windows/Assets/icons/icon.png"
+          },
+          {
+            "name": "VigilWatt",
+            "link": "https://github.com/evren-oct/vigil-watt",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/vigilwatt.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/evren-oct/vigil-watt/main/src/VigilWatt.App/Assets/VigilWatt.ico"
+          },
+          {
+            "name": "Voidstrap",
+            "link": "https://github.com/KloBraticc/Voidstrap",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/voidstrap.webp",
+            "original_logo_url": "https://github.com/KloBraticc.png"
+          },
+          {
+            "name": "Volumey",
+            "link": "https://github.com/G-Stas/Volumey",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/volumey.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/G-Stas/Volumey/main/Volumey.Package/Assets/Square150x150Logo.scale-200.png"
+          },
+          {
+            "name": "vPaste",
+            "link": "https://github.com/Loxonl/vPaste-desktop",
+            "tag": "WDA",
+            "tags": [
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/vpaste.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png"
+          },
+          {
+            "name": "wiina",
+            "link": "https://github.com/RareSpecies233/wiina",
+            "tag": "WDA",
+            "tags": [
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/wiina.webp",
+            "original_logo_url": "https://github.com/RareSpecies233.png"
+          },
+          {
+            "name": "WinBitTorrent",
+            "link": "https://github.com/Gorbachevvv/winBitTorrent",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/winbittorrent.webp",
+            "original_logo_url": "https://github.com/Gorbachevvv/winBitTorrent/raw/master/docs/images/logo.png"
+          },
+          {
+            "name": "Xampp Multidomain Manager",
+            "link": "https://github.com/amirandev/Xampp-Multidomain-Manager-Windows",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/xampp-multidomain-manager.webp",
+            "original_logo_url": "https://github.com/amirandev.png"
+          },
+          {
+            "name": "YolanLive",
+            "link": "https://github.com/ShenShenSshen/YolanLive",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/yolanlive.webp",
+            "original_logo_url": "https://github.com/ShenShenSshen/YolanLive/raw/main/docs/branding/yolanlive-d4.png"
           },
           {
             "name": "ZapWin",
@@ -47,6 +506,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/zapwin.webp",
             "original_logo_url": "https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png"
+          },
+          {
+            "name": "zinc",
+            "link": "https://github.com/zerebos/zinc",
+            "tag": "WDA",
+            "tags": [
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/zinc.webp",
+            "original_logo_url": "https://github.com/zerebos/zinc/raw/main/src/Zinc/Assets/Brand/quadrant-zinc-light.svg"
           }
         ]
       }
@@ -277,6 +747,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/breezy89757/Harness.WinUI/main/docs/logo.png"
           },
           {
+            "name": "Hermes Desktop",
+            "link": "https://github.com/RedWoodOG/Hermes-Desktop",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/hermes-desktop.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/RedWoodOG/Hermes-Desktop/main/Desktop/HermesDesktop/Assets/Square150x150Logo.scale-200.png"
+          },
+          {
             "name": "KaiROS AI",
             "link": "https://github.com/avikeid2007/KaiROS-AI",
             "tag": "WDM",
@@ -502,6 +983,17 @@
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.26260.13973794048823972.a43fe6f2-a30f-494f-b258-32de04f940b5.33e26594-7651-4a97-a6be-95e9b64c24fd?h=102"
           },
           {
+            "name": "CanvasMind",
+            "link": "https://github.com/martin98-afk/CanvasMind",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/canvasmind.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/martin98-afk/CanvasMind/master/icons/logo3.png"
+          },
+          {
             "name": "Interviewer Copilot",
             "link": "https://apps.microsoft.com/detail/9pjvpmsb6gvh",
             "tag": "WDM",
@@ -638,6 +1130,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/airtaxi/AI-Usage-Monitor-and-Switcher/master/CliAccountSwitcher.WinUI/Assets/StoreLogo.scale-150.png"
           },
           {
+            "name": "Claude Usage for Windows",
+            "link": "https://github.com/sr-kai/claudeusagewin",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/claude-usage-for-windows.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/sr-kai/claudeusagewin/main/icons/claudeusagewin.ico"
+          },
+          {
             "name": "Codex Beacon",
             "link": "https://github.com/hurmuri/codex-beacon",
             "tag": "WD",
@@ -765,6 +1268,17 @@
             "price": "Free",
             "logo_url": "/assets/apps/rulia-manga-reader.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.22835.13851387518039871.75f617f2-c9df-4769-9e03-ff7a99629913.932e2526-569b-470b-9c4a-11416ebdfce0?h=115"
+          },
+          {
+            "name": "ShadowViewer",
+            "link": "https://github.com/kitUIN/ShadowViewer",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/shadowviewer.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/kitUIN/ShadowViewer/master/ShadowViewer/Assets/StoreLogo.scale-400.png"
           },
           {
             "name": "Yukari - Comic Manager/Reader",
@@ -1245,6 +1759,17 @@
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.50885.13816765206930487.e5590b69-b42c-4a23-956a-e852056dcb3b.51dcbb4a-fa3e-47d9-b308-74b27316bea4?h=115"
           },
           {
+            "name": "Comrade",
+            "link": "https://github.com/antoniovazquezblanco/Comrade",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/comrade.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/antoniovazquezblanco/Comrade/main/COMrade/Assets/AppIcon.png"
+          },
+          {
             "name": "ConTeXt IDE",
             "link": "https://github.com/WelterDevelopment/ConTeXt-IDE-WinUI",
             "tag": "WD",
@@ -1408,6 +1933,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/fluenthub.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.45038.13664283492326614.629f79aa-33be-41c1-991b-c727dea3bb1d.abe7a915-6040-4ea9-b38c-86d1cde6d0ab?h=115"
+          },
+          {
+            "name": "FluentSetup",
+            "link": "https://github.com/TIANLI0/FluentSetup",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/fluentsetup.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/TIANLI0/FluentSetup/main/src/Builder/Assets/AppIcon.png"
           },
           {
             "name": "Foundry OSD",
@@ -1683,6 +2219,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/paqetfire.webp",
             "original_logo_url": "https://raw.githubusercontent.com/4H1R/paqetfire/main/src/PaqetFire.Desktop/Assets/PaqetFire-1024.png"
+          },
+          {
+            "name": "Porthole",
+            "link": "https://github.com/celloza/porthole",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/porthole.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/celloza/porthole/main/src/Porthole.App/Assets/Square150x150Logo.scale-200.png"
           },
           {
             "name": "PreLaunchTaskr",
@@ -2023,6 +2570,17 @@
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.30327.13811465872225312.e32f0ffa-7415-4f6e-8afb-b07a9820d839.5534afad-7d3c-4c50-8d45-256ca96378f5?h=115"
           },
           {
+            "name": "Xampp Multidomain Manager",
+            "link": "https://github.com/amirandev/Xampp-Multidomain-Manager-Windows",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/xampp-multidomain-manager.webp",
+            "original_logo_url": "https://github.com/amirandev.png"
+          },
+          {
             "name": "Xiyi ViVeTool GUI",
             "link": "https://apps.microsoft.com/detail/9p1bw5wb82mh",
             "tag": "WDM",
@@ -2054,6 +2612,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/zapret-mirrly-gui.webp",
             "original_logo_url": "https://raw.githubusercontent.com/joycecurcirt539-dot/zapret-mirrly-gui/refs/heads/main/Assets/AppIcon.ico"
+          },
+          {
+            "name": "zinc",
+            "link": "https://github.com/zerebos/zinc",
+            "tag": "WDA",
+            "tags": [
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/zinc.webp",
+            "original_logo_url": "https://github.com/zerebos/zinc/raw/main/src/Zinc/Assets/Brand/quadrant-zinc-light.svg"
           }
         ]
       }
@@ -2191,6 +2760,17 @@
             ],
             "price": "FOSS",
             "logo_url": "/assets/apps/qbittorrent-fluent-theme.webp"
+          },
+          {
+            "name": "WinBitTorrent",
+            "link": "https://github.com/Gorbachevvv/winBitTorrent",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/winbittorrent.webp",
+            "original_logo_url": "https://github.com/Gorbachevvv/winBitTorrent/raw/master/docs/images/logo.png"
           },
           {
             "name": "Wintor - Torrent Client",
@@ -2786,6 +3366,17 @@
             "original_logo_url": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxvwGwZ.ul_kRzKtaGULwJ6GFTkuKa6ZJxqS_PKPERcAnFHeFjjI2IXoOh4rwGjoCdAZTdSccQRcWRXQC2R_KYgk-&format=source&h=210"
           },
           {
+            "name": "Nlight",
+            "link": "https://github.com/brandonzorn/Nlight",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/nlight.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/brandonzorn/Nlight/master/.github/assets/readme_logo.png"
+          },
+          {
             "name": "ShortyMath (Preview)",
             "link": "https://apps.microsoft.com/detail/9mt1094rw8fg",
             "tag": "WDM",
@@ -2959,6 +3550,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/earmark.webp",
             "original_logo_url": "https://raw.githubusercontent.com/williamckha/earmark/refs/heads/master/Earmark/Assets/moon.png"
+          },
+          {
+            "name": "GuanLan",
+            "link": "https://github.com/48645970/guanlan",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/guanlan.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/48645970/guanlan/master/resources/images/logo.png"
           },
           {
             "name": "MyMoney",
@@ -3329,6 +3931,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/Valkirie/HandheldCompanion/refs/heads/main/HandheldCompanion/Resources/icon.png"
           },
           {
+            "name": "Integrated Mod Manager",
+            "link": "https://github.com/uyujkk/Integrated_Mod_Manager",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/integrated-mod-manager.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/src/WinUI3/Assets/AppIcon.png"
+          },
+          {
             "name": "JASM",
             "link": "https://github.com/Jorixon/JASM",
             "tag": "WDM",
@@ -3626,6 +4239,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/VersatileProject/Versatile/refs/heads/master/Versatile/Assets/WindowIcon.ico"
           },
           {
+            "name": "Voidstrap",
+            "link": "https://github.com/KloBraticc/Voidstrap",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/voidstrap.webp",
+            "original_logo_url": "https://github.com/KloBraticc.png"
+          },
+          {
             "name": "WaveTools",
             "link": "https://github.com/JamXi233/WaveTools",
             "tag": "WDM",
@@ -3759,6 +4383,18 @@
         "icon_url": null,
         "apps": [
           {
+            "name": "FlyPhotos",
+            "link": "https://github.com/riyasy/FlyPhotos",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/flyphotos.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/riyasy/FlyPhotos/main/Src/FlyPhotos/Assets/app-icon.ico"
+          },
+          {
             "name": "Image Viewer",
             "link": "https://github.com/dragonofmercy/image-viewer",
             "tag": "WDM",
@@ -3867,6 +4503,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/at-image-converter.webp",
             "original_logo_url": "https://raw.githubusercontent.com/airtaxi/AT-Image-Converter/refs/heads/master/AT%20Image%20Converter/Assets/Icon.png"
+          },
+          {
+            "name": "Camera Watermark",
+            "link": "https://github.com/qianchuan0124/camera-water-mark",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/camera-watermark.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/qianchuan0124/camera-water-mark/main/resource/logos/xmage.png"
           },
           {
             "name": "Constellate",
@@ -4082,6 +4729,18 @@
             "icon_url": null,
             "apps": [
               {
+                "name": "FlyPhotos",
+                "link": "https://github.com/riyasy/FlyPhotos",
+                "tag": "WDM",
+                "tags": [
+                  "WDM",
+                  "WDA"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/flyphotos.webp",
+                "original_logo_url": "https://raw.githubusercontent.com/riyasy/FlyPhotos/main/Src/FlyPhotos/Assets/app-icon.ico"
+              },
+              {
                 "name": "Image Viewer",
                 "link": "https://github.com/dragonofmercy/image-viewer",
                 "tag": "WDM",
@@ -4196,6 +4855,17 @@
                 "price": "FOSS",
                 "logo_url": "/assets/apps/at-image-converter.webp",
                 "original_logo_url": "https://raw.githubusercontent.com/airtaxi/AT-Image-Converter/refs/heads/master/AT%20Image%20Converter/Assets/Icon.png"
+              },
+              {
+                "name": "Camera Watermark",
+                "link": "https://github.com/qianchuan0124/camera-water-mark",
+                "tag": "WD",
+                "tags": [
+                  "WD"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/camera-watermark.webp",
+                "original_logo_url": "https://raw.githubusercontent.com/qianchuan0124/camera-water-mark/main/resource/logos/xmage.png"
               },
               {
                 "name": "Constellate",
@@ -4910,6 +5580,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/ffrafat/JBLControl/refs/heads/main/windows/JBLControl.Windows/Assets/Store/StoreLogo.png"
           },
           {
+            "name": "Lyric2TTML",
+            "link": "https://github.com/6hdj/lrc-ttml",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/lyric2ttml.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/6hdj/lrc-ttml/main/docs/icon.png"
+          },
+          {
             "name": "LyricEase",
             "link": "https://install.appcenter.ms/users/brandonw3612/apps/lyricease/distribution_groups/public",
             "tag": "WDM",
@@ -5565,6 +6246,17 @@
                 "price": "FOSS",
                 "logo_url": "/assets/apps/jblcontrol.webp",
                 "original_logo_url": "https://raw.githubusercontent.com/ffrafat/JBLControl/refs/heads/main/windows/JBLControl.Windows/Assets/Store/StoreLogo.png"
+              },
+              {
+                "name": "Lyric2TTML",
+                "link": "https://github.com/6hdj/lrc-ttml",
+                "tag": "WDM",
+                "tags": [
+                  "WDM"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/lyric2ttml.webp",
+                "original_logo_url": "https://raw.githubusercontent.com/6hdj/lrc-ttml/main/docs/icon.png"
               },
               {
                 "name": "LyricEase",
@@ -6259,6 +6951,17 @@
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.10030.14039383140636035.e9135bd6-13f3-4f41-9802-b6e19138b212.269841a4-dff0-48b5-b606-c72b35244855?h=102"
           },
           {
+            "name": "mpvw",
+            "link": "https://github.com/ikas-mc/mpv-winui-player",
+            "tag": "WDA",
+            "tags": [
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/mpvw.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/ikas-mc/mpv-winui-player/main/mpv-winui/mpv-winui/Assets/StoreLogo.scale-400.png"
+          },
+          {
             "name": "Netease Filmly",
             "link": "https://bmh.163.com/",
             "tag": "WDM",
@@ -6314,6 +7017,17 @@
             "original_logo_url": "https://github.com/huynhsontung/Screenbox/raw/main/Screenbox/Assets/StoreLogo.scale-400.png"
           },
           {
+            "name": "wiina",
+            "link": "https://github.com/RareSpecies233/wiina",
+            "tag": "WDA",
+            "tags": [
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/wiina.webp",
+            "original_logo_url": "https://github.com/RareSpecies233.png"
+          },
+          {
             "name": "Apple TV",
             "link": "https://apps.microsoft.com/detail/9nm4t8b9jqz1",
             "tag": "WDM",
@@ -6336,6 +7050,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/insomniachi/FluentFin/refs/heads/master/FluentFin/Assets/StoreLogo.scale-150.png"
           },
           {
+            "name": "HDREZKA",
+            "link": "https://github.com/eddinwork/HDREZKA",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/hdrezka.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/eddinwork/HDREZKA/main/src/HDREZKA.App/Assets/logo.png"
+          },
+          {
             "name": "HyPlayer",
             "link": "https://github.com/HyPlayer/HyPlayer",
             "tag": "WDM",
@@ -6354,6 +7079,17 @@
               "WDM"
             ],
             "price": "Free"
+          },
+          {
+            "name": "Momoka",
+            "link": "https://github.com/cudamin/Momoka",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/momoka.webp",
+            "original_logo_url": "https://github.com/cudamin.png"
           },
           {
             "name": "MovTv",
@@ -6376,6 +7112,28 @@
             "price": "Free",
             "logo_url": "/assets/apps/smoothtube.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.29230.14573795913827913.6c438cd0-238c-43ee-94a9-426f9002c818.ceca136d-5651-49c4-bc49-e422d170f589?h=115"
+          },
+          {
+            "name": "TVBox for Windows",
+            "link": "https://github.com/blueberry2568/TVBox-for-Windows",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/tvbox-for-windows.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/blueberry2568/TVBox-for-Windows/main/windows/TVBox.Windows/Assets/icons/icon.png"
+          },
+          {
+            "name": "YolanLive",
+            "link": "https://github.com/ShenShenSshen/YolanLive",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/yolanlive.webp",
+            "original_logo_url": "https://github.com/ShenShenSshen/YolanLive/raw/main/docs/branding/yolanlive-d4.png"
           },
           {
             "name": "AniMoe",
@@ -6681,6 +7439,17 @@
                 "original_logo_url": "https://store-images.s-microsoft.com/image/apps.10030.14039383140636035.e9135bd6-13f3-4f41-9802-b6e19138b212.269841a4-dff0-48b5-b606-c72b35244855?h=102"
               },
               {
+                "name": "mpvw",
+                "link": "https://github.com/ikas-mc/mpv-winui-player",
+                "tag": "WDA",
+                "tags": [
+                  "WDA"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/mpvw.webp",
+                "original_logo_url": "https://raw.githubusercontent.com/ikas-mc/mpv-winui-player/main/mpv-winui/mpv-winui/Assets/StoreLogo.scale-400.png"
+              },
+              {
                 "name": "Netease Filmly",
                 "link": "https://bmh.163.com/",
                 "tag": "WDM",
@@ -6734,6 +7503,17 @@
                 "price": "FOSS",
                 "logo_url": "/assets/apps/screenbox.webp",
                 "original_logo_url": "https://github.com/huynhsontung/Screenbox/raw/main/Screenbox/Assets/StoreLogo.scale-400.png"
+              },
+              {
+                "name": "wiina",
+                "link": "https://github.com/RareSpecies233/wiina",
+                "tag": "WDA",
+                "tags": [
+                  "WDA"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/wiina.webp",
+                "original_logo_url": "https://github.com/RareSpecies233.png"
               }
             ]
           },
@@ -6764,6 +7544,17 @@
                 "original_logo_url": "https://raw.githubusercontent.com/insomniachi/FluentFin/refs/heads/master/FluentFin/Assets/StoreLogo.scale-150.png"
               },
               {
+                "name": "HDREZKA",
+                "link": "https://github.com/eddinwork/HDREZKA",
+                "tag": "WDM",
+                "tags": [
+                  "WDM"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/hdrezka.webp",
+                "original_logo_url": "https://raw.githubusercontent.com/eddinwork/HDREZKA/main/src/HDREZKA.App/Assets/logo.png"
+              },
+              {
                 "name": "HyPlayer",
                 "link": "https://github.com/HyPlayer/HyPlayer",
                 "tag": "WDM",
@@ -6782,6 +7573,17 @@
                   "WDM"
                 ],
                 "price": "Free"
+              },
+              {
+                "name": "Momoka",
+                "link": "https://github.com/cudamin/Momoka",
+                "tag": "WDM",
+                "tags": [
+                  "WDM"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/momoka.webp",
+                "original_logo_url": "https://github.com/cudamin.png"
               },
               {
                 "name": "MovTv",
@@ -6804,6 +7606,28 @@
                 "price": "Free",
                 "logo_url": "/assets/apps/smoothtube.webp",
                 "original_logo_url": "https://store-images.s-microsoft.com/image/apps.29230.14573795913827913.6c438cd0-238c-43ee-94a9-426f9002c818.ceca136d-5651-49c4-bc49-e422d170f589?h=115"
+              },
+              {
+                "name": "TVBox for Windows",
+                "link": "https://github.com/blueberry2568/TVBox-for-Windows",
+                "tag": "WDM",
+                "tags": [
+                  "WDM"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/tvbox-for-windows.webp",
+                "original_logo_url": "https://raw.githubusercontent.com/blueberry2568/TVBox-for-Windows/main/windows/TVBox.Windows/Assets/icons/icon.png"
+              },
+              {
+                "name": "YolanLive",
+                "link": "https://github.com/ShenShenSshen/YolanLive",
+                "tag": "WD",
+                "tags": [
+                  "WD"
+                ],
+                "price": "FOSS",
+                "logo_url": "/assets/apps/yolanlive.webp",
+                "original_logo_url": "https://github.com/ShenShenSshen/YolanLive/raw/main/docs/branding/yolanlive-d4.png"
               }
             ]
           },
@@ -7055,6 +7879,17 @@
       {
         "subheading": "",
         "apps": [
+          {
+            "name": "Adobe Camera Profiles Unlocker",
+            "link": "https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/adobe-camera-profiles-unlocker.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker/master/src/Unlocker.WinUI/Assets/Square150x150Logo.scale-200.png"
+          },
           {
             "name": "Camo",
             "link": "https://camo.com/studio",
@@ -8743,6 +9578,17 @@
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.11032.13854777050336662.0a26e61e-6a94-48e7-a748-d0214b80c614.6e27eeb8-e0a8-4a05-8cd9-28f44ef3af9f?h=102"
           },
           {
+            "name": "DingLater",
+            "link": "https://github.com/zJay26/DingLater",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/dinglater.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/zJay26/DingLater/main/src/DingLater.App/Assets/IconCandidates/hourglass.png"
+          },
+          {
             "name": "Easy Document Office",
             "link": "https://apps.microsoft.com/detail/9nsq7m2g3n0g",
             "tag": "WD",
@@ -8804,7 +9650,9 @@
             "tags": [
               "WDM"
             ],
-            "price": "Paid"
+            "price": "Paid",
+            "logo_url": "/assets/apps/focushaze.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/pietruh00s/FocusHaze/main/docs/assets/icon.png"
           },
           {
             "name": "Fluent Stopwatch",
@@ -9092,6 +9940,17 @@
             "price": "Free",
             "logo_url": "/assets/apps/shortcuts-center.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.35351.13586329838717669.ab87a98d-8ac3-4a16-92fa-5ddb62ba62f4.57ef541f-d0eb-48f6-8070-7089f44386d2?h=115"
+          },
+          {
+            "name": "SikaTimeTracker",
+            "link": "https://github.com/Jamesika/SikaTimeTracker",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/sikatimetracker.webp",
+            "original_logo_url": "https://avatars.githubusercontent.com/u/23502082?v=4"
           },
           {
             "name": "SillClip",
@@ -9474,6 +10333,18 @@
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.27704.13702587440973842.cb31ef3b-e6fc-4948-8cc3-999a55dcc8de.9b78ccda-aa7b-4e47-8fd4-849956f18507?h=102"
           },
           {
+            "name": "KeePass Fluent Theme",
+            "link": "https://github.com/WestMc002/KeePass-Fluent-Theme",
+            "tag": "WD",
+            "tags": [
+              "WD",
+              "🎨"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/keepass-fluent-theme.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/WestMc002/KeePass-Fluent-Theme/main/Resources/GS-Logo.png"
+          },
+          {
             "name": "Orayo",
             "link": "https://github.com/barkure/Orayo",
             "tag": "WDM",
@@ -9557,6 +10428,18 @@
             "original_logo_url": "https://raw.githubusercontent.com/kaoshipaws/atollvpn/main/README/Logo.png"
           },
           {
+            "name": "Cloudfluent One",
+            "link": "https://github.com/CloudfluentOne/CloudfluentOne",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/cloudfluent-one.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/CloudfluentOne/CloudfluentOne/main/CloudflareOne.Fluent/Assets/AppMark.png"
+          },
+          {
             "name": "Proton VPN",
             "link": "https://github.com/ProtonVPN/win-app",
             "tag": "WD",
@@ -9566,6 +10449,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/proton-vpn.webp",
             "original_logo_url": "https://vpncdn.protonweb.com/image-transformation/?s=c&image=image%2Fupload%2Fstatic%2Flogos%2Ficons%2Fvpn_f9embt.svg"
+          },
+          {
+            "name": "Tailscale",
+            "link": "https://tailscale.com/download/windows",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/tailscale.webp",
+            "original_logo_url": "https://tailscale.com/favicon.png"
           },
           {
             "name": "Tailscale Client",
@@ -9948,6 +10842,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/Chill-Astro/Lamina-Calculator/refs/heads/main/Lamina/Assets/StoreLogo.scale-150.png"
           },
           {
+            "name": "SuperCalc",
+            "link": "https://github.com/CS-LX/SuperCalc",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/supercalc.webp",
+            "original_logo_url": "https://avatars.githubusercontent.com/u/102494904?v=4"
+          },
+          {
             "name": "Trayulator",
             "link": "https://github.com/Tray-Land/trayulator",
             "tag": "WDA",
@@ -10073,6 +10978,17 @@
             "price": "Free",
             "logo_url": "/assets/apps/procview.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.60511.13830291706284322.d117e66d-8142-46ef-a8ed-07318f9a70f0.96724149-0b50-45f7-86bc-52c9ca5e5caa?h=115"
+          },
+          {
+            "name": "Pulse",
+            "link": "https://github.com/pooriyayt/pulse-system-monitor",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/pulse.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/pooriyayt/pulse-system-monitor/main/Pulse/Assets/StoreLogo.png"
           },
           {
             "name": "Pulse Windows",
@@ -10288,6 +11204,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/builtbybel/FluentCleaner/refs/heads/main/FluentCleaner/Assets/AppIcon.ico"
           },
           {
+            "name": "FluentTweaker",
+            "link": "https://github.com/builtbybel/FluentTweaker",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/fluenttweaker.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/builtbybel/FluentTweaker/main/Winslop.Legacy/Winslop/AppIcon.png"
+          },
+          {
             "name": "FormatDiskPro",
             "link": "https://github.com/xfiberex/FormatDiskPro",
             "tag": "WDM",
@@ -10435,6 +11362,18 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/dtran.webp",
             "original_logo_url": "https://raw.githubusercontent.com/denbdenb/dTran/refs/heads/main/assets/StoreLogo.png"
+          },
+          {
+            "name": "Easydict",
+            "link": "https://github.com/xiaocang/easydict_win32",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/easydict.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/xiaocang/easydict_win32/master/dotnet/src/Easydict.WinUI/Assets/Branding/AppIconSource.png"
           },
           {
             "name": "Flint",
@@ -10904,6 +11843,18 @@
             "original_logo_url": "https://raw.githubusercontent.com/uponatime2019/BetterWinClipboard/main/Assets/AppIcon.ico"
           },
           {
+            "name": "BetterClipboard",
+            "link": "https://github.com/Nucs/BetterClipboard",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/betterclipboard.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/Nucs/BetterClipboard/main/packaging/msix/Assets/StoreLogo.scale-400.png"
+          },
+          {
             "name": "Blip",
             "link": "https://blip.net/",
             "tag": "WDM",
@@ -11282,6 +12233,17 @@
             "price": "Free",
             "logo_url": "/assets/apps/document-scan.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.4598.14249274469198204.c79d4d8c-e0eb-41ec-9bd0-43f18c1901e8.b220896a-1f1c-4cd9-b889-5746b3c29a5f?h=210"
+          },
+          {
+            "name": "DocWen",
+            "link": "https://github.com/ZHYX91/docwen",
+            "tag": "WD",
+            "tags": [
+              "WD"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/docwen.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/ZHYX91/docwen/main/assets/icon.png"
           },
           {
             "name": "Droid Transfer",
@@ -11690,6 +12652,17 @@
             "price": "Free",
             "logo_url": "/assets/apps/fluver.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.44312.14000411030226882.407c609a-103a-4748-ae11-a80d9503aecf.136bc8b1-db54-4cce-a3a4-490bb2634f65?h=115"
+          },
+          {
+            "name": "FocusHaze",
+            "link": "https://github.com/pietruh00s/FocusHaze",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/focushaze.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/pietruh00s/FocusHaze/main/docs/assets/icon.png"
           },
           {
             "name": "FocusPocus",
@@ -12421,6 +13394,17 @@
             "price": "FOSS"
           },
           {
+            "name": "MV2 Launcher",
+            "link": "https://github.com/onlytrisdev/chrome-enable-mv2",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "Free",
+            "logo_url": "/assets/apps/mv2-launcher.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/onlytrisdev/chrome-enable-mv2/main/src/Mv2Enabler.Gui/Assets/Square150x150Logo.scale-200.png"
+          },
+          {
             "name": "MyComputerManager",
             "link": "https://github.com/1357310795/MyComputerManager",
             "tag": "WDM",
@@ -12569,6 +13553,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/omenflow.webp",
             "original_logo_url": "https://raw.githubusercontent.com/yunusemreyl/omen-space-windows/refs/heads/main/OmenSpace.App/Assets/StoreLogo.png"
+          },
+          {
+            "name": "OmenXHub",
+            "link": "https://github.com/MasonDye/OmenXHub",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/omenxhub.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/MasonDye/OmenXHub/main/assets/logo.png"
           },
           {
             "name": "OpenQCY Desktop",
@@ -12778,6 +13773,17 @@
             "original_logo_url": "https://raw.githubusercontent.com/XYZ1024-alt/PredatorLite/refs/heads/main/src/PredatorLite.Package/Assets/StoreLogo.png"
           },
           {
+            "name": "PrintDialogX",
+            "link": "https://github.com/Fei-Sheng-Wu/PrintDialogX",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/printdialogx.webp",
+            "original_logo_url": "https://avatars.githubusercontent.com/u/36951947?v=4"
+          },
+          {
             "name": "ProcessKeeper",
             "link": "https://github.com/KangQiovo/ProcessKeeper",
             "tag": "WD",
@@ -12941,6 +13947,17 @@
             "price": "FOSS",
             "logo_url": "/assets/apps/rememory-clipboard-manager.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.235.13657079754310886.740e3a36-e022-455d-ad14-0a8db5b8ae57.0089bafc-1f93-4f24-916d-11622405c69a?h=210"
+          },
+          {
+            "name": "Remote Buddy",
+            "link": "https://github.com/zfdang/remote-buddy-windows",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/remote-buddy.webp",
+            "original_logo_url": "https://avatars.githubusercontent.com/u/1241196?v=4"
           },
           {
             "name": "Remote Toolbox",
@@ -13689,6 +14706,18 @@
             "original_logo_url": "https://raw.githubusercontent.com/bnsware/UWin/refs/heads/main/kaynak/UWin.Uygulama/Varliklar/uwin-64.png"
           },
           {
+            "name": "VigilWatt",
+            "link": "https://github.com/evren-oct/vigil-watt",
+            "tag": "WDM",
+            "tags": [
+              "WDM",
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/vigilwatt.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/evren-oct/vigil-watt/main/src/VigilWatt.App/Assets/VigilWatt.ico"
+          },
+          {
             "name": "VolumeCtrl - Control App Volume",
             "link": "https://apps.microsoft.com/detail/9p5t8mc7nhsm",
             "tag": "WD",
@@ -13698,6 +14727,28 @@
             "price": "Free",
             "logo_url": "/assets/apps/volumectrl-control-app-volume.webp",
             "original_logo_url": "https://store-images.s-microsoft.com/image/apps.30885.14633118069558440.148bc52b-ff32-484a-84bd-cc1baac176f7.95ee8e82-70f9-4eaa-a10f-65ae0ecf011f?h=210"
+          },
+          {
+            "name": "Volumey",
+            "link": "https://github.com/G-Stas/Volumey",
+            "tag": "WDM",
+            "tags": [
+              "WDM"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/volumey.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/G-Stas/Volumey/main/Volumey.Package/Assets/Square150x150Logo.scale-200.png"
+          },
+          {
+            "name": "vPaste",
+            "link": "https://github.com/Loxonl/vPaste-desktop",
+            "tag": "WDA",
+            "tags": [
+              "WDA"
+            ],
+            "price": "FOSS",
+            "logo_url": "/assets/apps/vpaste.webp",
+            "original_logo_url": "https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png"
           },
           {
             "name": "Wake on LAN",
